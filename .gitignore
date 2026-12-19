@@ -1,0 +1,5 @@
+# file nguồn dùng để dựng web, không đưa lên repo
+/[0-9].svg
+/[0-9][0-9].svg
+/m[0-9].pdf
+_goc/
